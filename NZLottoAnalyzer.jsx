@@ -9,6 +9,7 @@ import * as XLSX from "xlsx";
 // NOTE: Powerball expanded from a 10-ball to a 14-ball pool at draw #2621
 // (16 Sep 2026) — draws before that use the old 1-10 range, #2621+ use 1-14.
 const FALLBACK = [
+  { draw: 2648, date: "2026-12-19", numbers: [6, 13, 21, 26, 31, 38], bonus: 11, powerball: 4 },
   { draw: 2647, date: "2026-12-16", numbers: [6, 8, 20, 21, 36, 40], bonus: 15, powerball: 10 },
   { draw: 2646, date: "2026-12-12", numbers: [1, 5, 12, 15, 19, 25], bonus: 18, powerball: 13 },
   { draw: 2645, date: "2026-12-09", numbers: [7, 8, 10, 28, 29, 32], bonus: 16, powerball: 10 },
@@ -108,7 +109,6 @@ const FALLBACK = [
   { draw: 2551, date: "2026-01-14", numbers: [11, 24, 25, 28, 35, 40], bonus: 27, powerball: 10 },
   { draw: 2550, date: "2026-01-10", numbers: [5, 9, 15, 21, 31, 40], bonus: 25, powerball: 8 },
   { draw: 2549, date: "2026-01-07", numbers: [6, 8, 13, 16, 22, 24], bonus: 14, powerball: 3 },
-  { draw: 2548, date: "2026-01-03", numbers: [1, 5, 7, 8, 10, 26], bonus: 9, powerball: 4 },
 ];
 
 // ── Build frequency stats from any draws array ──────────────
